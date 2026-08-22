@@ -192,6 +192,6 @@ Every line of code I write is a small step toward becoming a better developer an
 
 ### 🚀 Learning • Building • Improving
 
-**⭐ Thanks for visiting my profile!**
+** Thanks for visiting my profile!**
 
 </div>
